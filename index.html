@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Malachi Edwards' personal portfolio featuring web development, project planning and event management.">
+<title>Malachi Edwards | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to main content</a>
+<header><div class="nav-wrap"><a class="brand" href="#home">ME / Portfolio</a><button id="menu" aria-expanded="false" aria-controls="links">Menu</button><nav id="links" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Me</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav><button id="theme" aria-pressed="false">Dark mode</button></div></header>
+<main id="main-content" tabindex="-1">
+<section id="home" class="hero"><div><p class="eyebrow">PERSONAL PORTFOLIO</p><h1>Hi, I'm Malachi Edwards.</h1><p>I am interested in technology, business operations and project management. Welcome to my portfolio.</p><a class="button" href="#projects">View my projects</a></div><img src="images/profile.jpg" width="640" height="480" alt="Graphic with the initials ME"></section>
+<section id="about"><p class="eyebrow">01 / ABOUT</p><h2>About Me</h2><p>I enjoy learning how technology and organization can help solve everyday problems. My interests include web development, teamwork, event planning and business operations. My goal is to continue developing my technical and professional skills.</p></section>
+<section id="skills"><p class="eyebrow">02 / SKILLS</p><h2>My skills</h2><table><caption>Areas of knowledge</caption><thead><tr><th scope="col">Skill</th><th scope="col">Application</th></tr></thead><tbody><tr><th scope="row">HTML and CSS</th><td>Website structure and design</td></tr><tr><th scope="row">JavaScript</th><td>Interactive web pages</td></tr><tr><th scope="row">Project planning</th><td>Tasks and schedules</td></tr><tr><th scope="row">Communication</th><td>Team coordination</td></tr></tbody></table></section>
+<section id="projects"><p class="eyebrow">03 / PROJECTS</p><h2>Selected projects</h2><p>Three sample projects representing my interests and coursework.</p><div id="gallery" class="gallery"></div><noscript>Please enable JavaScript to view the project gallery.</noscript></section>
+<section id="contact"><p class="eyebrow">04 / CONTACT</p><h2>Get in touch</h2><p>This is a demonstration form. No information is sent to a server.</p><form id="contact-form"><label for="name">Name (required)</label><input id="name" name="name" required minlength="2" maxlength="80" autocomplete="name"><label for="email">Email (required)</label><input id="email" name="email" type="email" required autocomplete="email"><label for="topic">Topic (required)</label><select id="topic" name="topic" required><option value="">Choose a topic</option><option>Projects</option><option>Career</option><option>Other</option></select><fieldset><legend>Preferred reply method</legend><label class="choice"><input type="radio" name="reply" value="email" checked> Email</label><label class="choice"><input type="radio" name="reply" value="none"> No reply needed</label></fieldset><label for="date">Preferred contact date (optional)</label><input id="date" name="date" type="date"><label for="message">Message (required, at least 10 characters)</label><textarea id="message" name="message" required minlength="10" maxlength="1000" rows="5"></textarea><button type="submit">Submit message</button><p id="feedback" role="status" aria-live="polite"></p></form></section>
+</main><footer>Malachi Edwards | Personal Portfolio</footer>
+</body></html>
